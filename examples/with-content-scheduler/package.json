@@ -1,0 +1,30 @@
+{
+  "name": "voltagent-example-with-content-scheduler",
+  "author": "",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.2"
+  },
+  "keywords": [
+    "agent",
+    "ai",
+    "voltagent",
+    "content",
+    "scheduler"
+  ],
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VoltAgent/voltagent.git",
+    "directory": "examples/with-content-scheduler"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx ./src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "type": "module"
+}
